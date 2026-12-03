@@ -60,9 +60,9 @@ I **test software, uncover & identify security vulns, and report them responsibl
 
 <h3 align="left">Connect with me: <img src="./assets/Port_HandShake.gif" width="35" align="middle"></h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/tarun-agnihotri69" target="_blank"><img align="middle" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tarun-agnihotri69" height="32" width="32" /></a>&nbsp;&nbsp;
-  <a href="mailto:tarunagnihotri534@gmail.com"><img align="middle" src="https://img.icons8.com/fluent/48/000000/gmail.png" height="32" width="32"/></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@Taruunn_69" target="_blank"><img align="middle" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@Taruunn_69" height="32" width="32" /></a>
+  <a href="https://www.npmjs.com/~tarunagnihotri534" target="_blank"><img align="middle" src="https://cdn.simpleicons.org/npm/CB3837" alt="npm" height="32" width="32" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/tarun_agniho3iii/" target="_blank"><img align="middle" src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="32" width="32" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/TARUNN_69" target="_blank"><img align="middle" src="https://cdn.simpleicons.org/x/9CA3AF" alt="X" height="32" width="32" /></a>
 </p>
 
 ---
