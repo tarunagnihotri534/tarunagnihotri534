@@ -23,8 +23,8 @@
 </div>
 
 <br>
-<hr>
-<br>
+
+*I **test software, uncover bugs, identify security vulns, and report them responsibly.** Building secure, reliable, and scalable digital experiences.*
 
 ### Selected Work
 
