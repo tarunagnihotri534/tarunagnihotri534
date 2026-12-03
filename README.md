@@ -107,18 +107,8 @@
   <a href="https://www.youtube.com/@Taruunn_69" target="_blank"><img align="middle" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@Taruunn_69" height="32" width="32" /></a>
 </p>
 
-<br>
-<hr>
-<br>
+---
 
-<h3 align="left">📊 GitHub Statistics & Metrics</h3>
-
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=tarunagnihotri534&show_icons=true&theme=tokyonight&count_private=true" height="180px" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tarunagnihotri534&layout=compact&theme=tokyonight" height="180px" alt="Top Languages" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tarunagnihotri534&theme=tokyonight" width="49%" alt="GitHub Streak" />
-  <img src="https://raw.githubusercontent.com/tarunagnihotri534/tarunagnihotri534/output/github-contribution-grid-snake.svg" width="49%" alt="Snake Game" />
-</p>
+<div align="center">
+  B.Tech Computer Science, Chandigarh University ('29) · <a href="https://github.com/tarunagnihotri534?tab=repositories">All repositories</a>
+</div>
