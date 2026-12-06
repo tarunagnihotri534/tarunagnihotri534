@@ -3,46 +3,46 @@
   "label": "npm downloads",
   "message": "2.5k",
   "color": "CB3837",
-  "totalDownloads": 2523,
+  "totalDownloads": 2550,
   "packagesPublished": 5,
   "packages": [
     {
       "name": "@tarunagnihotri534/jennie",
       "version": "1.1.1",
       "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
-      "downloads": 585
+      "downloads": 590
     },
     {
       "name": "loom-design-system-tokens",
       "version": "0.1.0",
       "description": "Design tokens for the Loom design system with compile-time 3-tier layering and WCAG AA contrast validation",
-      "downloads": 566
+      "downloads": 571
     },
     {
       "name": "loom-design-system",
       "version": "0.1.0",
       "description": "Unified Loom Design System: tokens, CSS variables, and accessible React UI components",
-      "downloads": 477
+      "downloads": 484
     },
     {
       "name": "loom-design-system-react",
       "version": "0.1.0",
       "description": "Accessible React UI components built strictly with Loom design tokens",
-      "downloads": 450
+      "downloads": 455
     },
     {
       "name": "cogito-cli",
       "version": "0.1.2",
       "description": "Institutional memory for your codebase. Cogito captures architectural decisions and surfaces them automatically when relevant files are edited.",
-      "downloads": 445
+      "downloads": 450
     }
   ],
   "breakdown": {
-    "cogito-cli": 445,
-    "@tarunagnihotri534/jennie": 585,
-    "loom-design-system": 477,
-    "loom-design-system-tokens": 566,
-    "loom-design-system-react": 450
+    "cogito-cli": 450,
+    "@tarunagnihotri534/jennie": 590,
+    "loom-design-system": 484,
+    "loom-design-system-tokens": 571,
+    "loom-design-system-react": 455
   },
-  "updatedAt": "2026-12-06T05:07:40.789Z"
+  "updatedAt": "2026-12-06T19:44:03.501Z"
 }
