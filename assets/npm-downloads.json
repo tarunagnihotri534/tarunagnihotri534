@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "label": "npm downloads",
-  "message": "2.6k",
+  "message": "2.7k",
   "color": "CB3837",
-  "totalDownloads": 2610,
+  "totalDownloads": 2674,
   "packagesPublished": 5,
   "packages": [
-    {
-      "name": "@tarunagnihotri534/jennie",
-      "version": "1.1.1",
-      "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
-      "downloads": 592
-    },
     {
       "name": "loom-design-system-tokens",
       "version": "0.1.0",
       "description": "Design tokens for the Loom design system with compile-time 3-tier layering and WCAG AA contrast validation",
-      "downloads": 590
+      "downloads": 608
+    },
+    {
+      "name": "@tarunagnihotri534/jennie",
+      "version": "1.1.1",
+      "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
+      "downloads": 595
     },
     {
       "name": "loom-design-system",
       "version": "0.1.0",
       "description": "Unified Loom Design System: tokens, CSS variables, and accessible React UI components",
-      "downloads": 500
+      "downloads": 517
     },
     {
       "name": "loom-design-system-react",
       "version": "0.1.0",
       "description": "Accessible React UI components built strictly with Loom design tokens",
-      "downloads": 476
+      "downloads": 494
     },
     {
       "name": "cogito-cli",
       "version": "0.1.2",
       "description": "Institutional memory for your codebase. Cogito captures architectural decisions and surfaces them automatically when relevant files are edited.",
-      "downloads": 452
+      "downloads": 460
     }
   ],
   "breakdown": {
-    "cogito-cli": 452,
-    "@tarunagnihotri534/jennie": 592,
-    "loom-design-system": 500,
-    "loom-design-system-tokens": 590,
-    "loom-design-system-react": 476
+    "cogito-cli": 460,
+    "@tarunagnihotri534/jennie": 595,
+    "loom-design-system": 517,
+    "loom-design-system-tokens": 608,
+    "loom-design-system-react": 494
   },
-  "updatedAt": "2026-12-08T01:01:57.425Z"
+  "updatedAt": "2026-12-08T22:53:00.294Z"
 }
