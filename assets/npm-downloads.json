@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "label": "npm downloads",
-  "message": "2.7k",
+  "message": "2.8k",
   "color": "CB3837",
-  "totalDownloads": 2746,
+  "totalDownloads": 2799,
   "packagesPublished": 5,
   "packages": [
-    {
-      "name": "loom-design-system-tokens",
-      "version": "0.1.0",
-      "description": "Design tokens for the Loom design system with compile-time 3-tier layering and WCAG AA contrast validation",
-      "downloads": 618
-    },
     {
       "name": "@tarunagnihotri534/jennie",
       "version": "1.1.1",
       "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
-      "downloads": 616
+      "downloads": 632
+    },
+    {
+      "name": "loom-design-system-tokens",
+      "version": "0.1.0",
+      "description": "Design tokens for the Loom design system with compile-time 3-tier layering and WCAG AA contrast validation",
+      "downloads": 628
     },
     {
       "name": "loom-design-system",
       "version": "0.1.0",
       "description": "Unified Loom Design System: tokens, CSS variables, and accessible React UI components",
-      "downloads": 526
+      "downloads": 536
     },
     {
       "name": "loom-design-system-react",
       "version": "0.1.0",
       "description": "Accessible React UI components built strictly with Loom design tokens",
-      "downloads": 505
+      "downloads": 513
     },
     {
       "name": "cogito-cli",
       "version": "0.1.2",
       "description": "Institutional memory for your codebase. Cogito captures architectural decisions and surfaces them automatically when relevant files are edited.",
-      "downloads": 481
+      "downloads": 490
     }
   ],
   "breakdown": {
-    "cogito-cli": 481,
-    "@tarunagnihotri534/jennie": 616,
-    "loom-design-system": 526,
-    "loom-design-system-tokens": 618,
-    "loom-design-system-react": 505
+    "cogito-cli": 490,
+    "@tarunagnihotri534/jennie": 632,
+    "loom-design-system": 536,
+    "loom-design-system-tokens": 628,
+    "loom-design-system-react": 513
   },
-  "updatedAt": "2026-12-15T09:15:34.572Z"
+  "updatedAt": "2026-12-16T05:27:10.529Z"
 }
