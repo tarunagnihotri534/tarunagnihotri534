@@ -3,14 +3,14 @@
   "label": "npm downloads",
   "message": "2.9k",
   "color": "CB3837",
-  "totalDownloads": 2862,
+  "totalDownloads": 2865,
   "packagesPublished": 5,
   "packages": [
     {
       "name": "@tarunagnihotri534/jennie",
       "version": "1.1.1",
       "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
-      "downloads": 651
+      "downloads": 653
     },
     {
       "name": "loom-design-system-tokens",
@@ -22,7 +22,7 @@
       "name": "loom-design-system",
       "version": "0.1.0",
       "description": "Unified Loom Design System: tokens, CSS variables, and accessible React UI components",
-      "downloads": 544
+      "downloads": 545
     },
     {
       "name": "loom-design-system-react",
@@ -39,10 +39,10 @@
   ],
   "breakdown": {
     "cogito-cli": 504,
-    "@tarunagnihotri534/jennie": 651,
-    "loom-design-system": 544,
+    "@tarunagnihotri534/jennie": 653,
+    "loom-design-system": 545,
     "loom-design-system-tokens": 640,
     "loom-design-system-react": 523
   },
-  "updatedAt": "2026-12-20T03:03:35.156Z"
+  "updatedAt": "2026-12-20T16:36:24.410Z"
 }
