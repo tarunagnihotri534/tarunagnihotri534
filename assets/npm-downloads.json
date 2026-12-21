@@ -3,7 +3,7 @@
   "label": "npm downloads",
   "message": "2.9k",
   "color": "CB3837",
-  "totalDownloads": 2865,
+  "totalDownloads": 2869,
   "packagesPublished": 5,
   "packages": [
     {
@@ -34,15 +34,15 @@
       "name": "cogito-cli",
       "version": "0.1.2",
       "description": "Institutional memory for your codebase. Cogito captures architectural decisions and surfaces them automatically when relevant files are edited.",
-      "downloads": 504
+      "downloads": 508
     }
   ],
   "breakdown": {
-    "cogito-cli": 504,
+    "cogito-cli": 508,
     "@tarunagnihotri534/jennie": 653,
     "loom-design-system": 545,
     "loom-design-system-tokens": 640,
     "loom-design-system-react": 523
   },
-  "updatedAt": "2026-12-21T03:25:11.837Z"
+  "updatedAt": "2026-12-21T20:39:28.922Z"
 }
