@@ -3,7 +3,7 @@
   "label": "npm downloads",
   "message": "2.9k",
   "color": "CB3837",
-  "totalDownloads": 2879,
+  "totalDownloads": 2886,
   "packagesPublished": 5,
   "packages": [
     {
@@ -16,19 +16,19 @@
       "name": "loom-design-system-tokens",
       "version": "0.1.0",
       "description": "Design tokens for the Loom design system with compile-time 3-tier layering and WCAG AA contrast validation",
-      "downloads": 641
+      "downloads": 643
     },
     {
       "name": "loom-design-system",
       "version": "0.1.0",
       "description": "Unified Loom Design System: tokens, CSS variables, and accessible React UI components",
-      "downloads": 548
+      "downloads": 550
     },
     {
       "name": "loom-design-system-react",
       "version": "0.1.0",
       "description": "Accessible React UI components built strictly with Loom design tokens",
-      "downloads": 525
+      "downloads": 528
     },
     {
       "name": "cogito-cli",
@@ -40,9 +40,9 @@
   "breakdown": {
     "cogito-cli": 512,
     "@tarunagnihotri534/jennie": 653,
-    "loom-design-system": 548,
-    "loom-design-system-tokens": 641,
-    "loom-design-system-react": 525
+    "loom-design-system": 550,
+    "loom-design-system-tokens": 643,
+    "loom-design-system-react": 528
   },
-  "updatedAt": "2026-12-23T04:16:59.100Z"
+  "updatedAt": "2026-12-23T18:29:38.720Z"
 }
