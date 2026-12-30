@@ -68,7 +68,7 @@
     <text x="36" y="162" font-size="14"><tspan fill="#484f58">location: </tspan><tspan fill="#39c5cf" font-weight="700">Lucknow, India</tspan></text>
     <text x="36" y="184" font-size="14"><tspan fill="#484f58">web:      </tspan><tspan fill="#58a6ff" font-weight="700">github.com/tarunagnihotri534</tspan></text>
     <!-- STATS_START -->
-    <text x="36" y="206" font-size="14"><tspan fill="#484f58">repos: </tspan><tspan fill="#e3b341" font-weight="700">105</tspan><tspan fill="#484f58">   followers: </tspan><tspan fill="#e3b341" font-weight="700">25</tspan><tspan fill="#484f58">   hireable: </tspan><tspan fill="#3fb950" font-weight="700">true</tspan></text>
+    <text x="36" y="206" font-size="14"><tspan fill="#484f58">repos: </tspan><tspan fill="#e3b341" font-weight="700">107</tspan><tspan fill="#484f58">   followers: </tspan><tspan fill="#e3b341" font-weight="700">26</tspan><tspan fill="#484f58">   hireable: </tspan><tspan fill="#3fb950" font-weight="700">true</tspan></text>
     <!-- STATS_END -->
   </g>
 
@@ -93,10 +93,10 @@
   <g opacity="0">
     <animate attributeName="opacity" begin="2.7s" dur="0.2s" values="0;1" fill="freeze"/>
     <!-- PROJECTS_LIST_START -->
-    <text x="36" y="262" font-size="14"><tspan fill="#e3b341">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">HealDroid/</tspan><tspan fill="#484f58">        TypeScript</tspan></text>
-    <text x="36" y="284" font-size="14"><tspan fill="#58a6ff">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">HexHound/</tspan><tspan fill="#484f58">         Python</tspan></text>
-    <text x="36" y="306" font-size="14"><tspan fill="#3fb950">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">Twiggy-Genie/</tspan><tspan fill="#484f58">     TypeScript</tspan></text>
-    <text x="36" y="328" font-size="14"><tspan fill="#bc8cff">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">SystemArchitectGSoC-27/</tspan><tspan fill="#484f58"> TypeScript</tspan></text>
+    <text x="36" y="262" font-size="14"><tspan fill="#e3b341">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">gitcord-ooo-test/</tspan><tspan fill="#484f58"> TypeScript</tspan></text>
+    <text x="36" y="284" font-size="14"><tspan fill="#58a6ff">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">HealDroid/</tspan><tspan fill="#484f58">        TypeScript</tspan></text>
+    <text x="36" y="306" font-size="14"><tspan fill="#3fb950">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">HexHound/</tspan><tspan fill="#484f58">         Python</tspan></text>
+    <text x="36" y="328" font-size="14"><tspan fill="#bc8cff">  &#x25CF; </tspan><tspan fill="#58a6ff" font-weight="700">Twiggy-Genie/</tspan><tspan fill="#484f58">     TypeScript</tspan></text>
     <!-- PROJECTS_LIST_END -->
   </g>
 
@@ -159,10 +159,10 @@
   <g opacity="0">
     <animate attributeName="opacity" begin="5.8s" dur="0.2s" values="0;1" fill="freeze"/>
     <!-- GIT_LOG_START -->
-    <text x="36" y="468" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">95bc10</tspan><tspan fill="#e6edf3" font-weight="700">  feat: connect Vercel frontend to...</tspan><tspan fill="#39c5cf">  (HealDroid)</tspan></text>
-    <text x="36" y="490" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">6099ab</tspan><tspan fill="#e6edf3" font-weight="700">  ui: filter solve trail tree to i...</tspan><tspan fill="#39c5cf">  (HexHound)</tspan></text>
-    <text x="36" y="512" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">5fe418</tspan><tspan fill="#e6edf3" font-weight="700">  docs: record Phase 1-3 measured ...</tspan><tspan fill="#39c5cf">  (Twiggy-Genie)</tspan></text>
-    <text x="36" y="534" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">a4c102</tspan><tspan fill="#e6edf3" font-weight="700">  Add SkillBot system architecture...</tspan><tspan fill="#39c5cf">  (SystemArchitectGSoC-27)</tspan></text>
+    <text x="36" y="468" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">2ca0e6</tspan><tspan fill="#e6edf3" font-weight="700">  Initial commit</tspan><tspan fill="#39c5cf">  (gitcord-ooo-test)</tspan></text>
+    <text x="36" y="490" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">95bc10</tspan><tspan fill="#e6edf3" font-weight="700">  feat: connect Vercel frontend to...</tspan><tspan fill="#39c5cf">  (HealDroid)</tspan></text>
+    <text x="36" y="512" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">6099ab</tspan><tspan fill="#e6edf3" font-weight="700">  ui: filter solve trail tree to i...</tspan><tspan fill="#39c5cf">  (HexHound)</tspan></text>
+    <text x="36" y="534" font-size="14"><tspan fill="#3fb950">  * </tspan><tspan fill="#e3b341">5fe418</tspan><tspan fill="#e6edf3" font-weight="700">  docs: record Phase 1-3 measured ...</tspan><tspan fill="#39c5cf">  (Twiggy-Genie)</tspan></text>
     <!-- GIT_LOG_END -->
   </g>
 
