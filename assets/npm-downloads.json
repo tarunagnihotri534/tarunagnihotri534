@@ -3,14 +3,14 @@
   "label": "npm downloads",
   "message": "3.2k",
   "color": "CB3837",
-  "totalDownloads": 3215,
+  "totalDownloads": 3231,
   "packagesPublished": 5,
   "packages": [
     {
       "name": "@tarunagnihotri534/jennie",
       "version": "1.2.0",
       "description": "The Autonomous AI Code Reviewer for Indie Devs & Teams",
-      "downloads": 924
+      "downloads": 940
     },
     {
       "name": "loom-design-system-tokens",
@@ -39,10 +39,10 @@
   ],
   "breakdown": {
     "cogito-cli": 526,
-    "@tarunagnihotri534/jennie": 924,
+    "@tarunagnihotri534/jennie": 940,
     "loom-design-system": 563,
     "loom-design-system-tokens": 662,
     "loom-design-system-react": 540
   },
-  "updatedAt": "2026-12-31T04:35:45.189Z"
+  "updatedAt": "2026-12-31T19:19:42.886Z"
 }
